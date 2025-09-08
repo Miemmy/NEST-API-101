@@ -1,0 +1,12 @@
+{
+  "_id": "ObjectId('...')",
+  "firstName": "Ada",
+  "lastName": "Obi",
+  "email": "ada.obi@example.com",
+  "matricNo": "ENG2025001",
+  "department": "Mechanical",
+  "level": 300,
+  "gpa": 4.2,
+  "createdAt": "2025-09-07T08:00:00Z",
+  "updatedAt": "2025-09-07T08:00:00Z"
+}
